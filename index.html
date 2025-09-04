@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Portfolio</title>
+
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+        />
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script
+            type="text/javascript"
+            src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+        ></script>
+
+        <link rel="stylesheet" href="./styles.css" />
+        <script type="module" src="./script.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <section id="home">
+                <img
+                    src="./images/doodles/background-wave-1.svg"
+                    class="background-wave"
+                />
+                <div class="navigation"></div>
+                <div class="container">
+                    <div class="images-container">
+                        <img src="./images/doodles/blob.png" class="blob" />
+                        <img src="./images/me/image1.jpg" class="blob-image" />
+                    </div>
+                    <div class="content">
+                        <h1>Hey Friends!</h1>
+                        <h4>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Consequatur dolorem non nam, perspiciatis
+                            quibusdam odit!
+                        </h4>
+                        <div class="buttons-container">
+                            <a
+                                href="./assets/resume.pdf"
+                                class="download-resume"
+                                download
+                            >
+                                <span class="text">Resume</span>
+                                <img
+                                    src="./images/icons/download.svg"
+                                    class="icon"
+                                />
+                            </a>
+                            <a href="#contact-me" class="contact-me">
+                                <span class="text">Contact Me</span>
+                                <img
+                                    src="./images/icons/mail.svg"
+                                    class="icon"
+                                />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about-me">
+                <div class="container">
+                    <div class="images-container">
+                        <div class="image">
+                            <img src="./images/me/image2.jpg" class="picture" />
+                        </div>
+
+                        <div class="image">
+                            <img src="./images/me/image3.jpg" class="picture" />
+                        </div>
+
+                        <div class="image">
+                            <img src="./images/me/image4.jpg" class="picture" />
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h2>Hi I'm Fernando</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Quod, animi mollitia! Error quod facere
+                            quisquam veritatis ratione. Excepturi fugit, quis
+                            atque non voluptatem tempora commodi doloremque
+                            aperiam illo, odit quas rem et sint laudantium
+                            officiis minus sapiente qui soluta. Esse!
+                            <br /><br />
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Aliquam optio suscipit ex nemo quod
+                            accusantium commodi vero fuga voluptate recusandae
+                            eos similique explicabo corporis repellendus
+                            molestiae possimus excepturi sint placeat id
+                            dolorem, voluptatem repudiandae iusto. Aspernatur
+                            possimus quidem tempore, animi libero omnis minus
+                            enim doloremque ipsa cumque, vero corrupti tempora
+                            velit! Mollitia at harum, non cumque enim amet nisi
+                            eius!
+                        </p>
+                    </div>
+                </div>
+                <div class="buttons-container">
+                    <a href="https://github.com/ThinkingTechDev" target="_blank"
+                        >Explore My Github</a
+                    >
+                    <a href="" target="_blank">Find Me On LinkedIn</a>
+                    <a href="#contact-me">Drop Me A Message</a>
+                </div>
+            </section>
+
+            <section id="references">
+                <div class="background-wave-container">
+                    <img
+                        src="./images/doodles/background-wave-2.svg"
+                        class="background-wave"
+                    />
+                </div>
+                <h2>What Others Say</h2>
+                <div class="swiper">
+                    <div class="swiper-wrapper"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <div class="header">
+                    <h2>Projects I've Built</h2>
+                    <div class="filter-container">
+                        <span>Filter By:</span>
+                        <select></select>
+                    </div>
+                </div>
+                <div class="projects-container"></div>
+                <button>Load More Projects</button>
+            </section>
+
+            <section id="contact-me">
+                <img
+                    src="./images/doodles/background-wave-3.svg"
+                    class="background-wave"
+                />
+                <h2>Drop Me A Message</h2>
+                <div class="content">
+                    <form id="form">
+                        <div>
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="First Name"
+                                required
+                            />
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Email Address"
+                                required`
+                            />
+                        </div>
+                        <input
+                            type="text"
+                            name="subject"
+                            placeholder="Subject"
+                            required
+                        />
+                        <textarea
+                            name="message"
+                            placeholder="Message"
+                            required
+                        ></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                    <div class="info">
+                        <p>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing
+                            elit. Velit, accusantium aliquam esse eos, sit,
+                            veniam adipisci maiores nesciunt nobis officiis
+                            molestiae ullam tempore? Reprehenderit voluptas
+                            recusandae ipsa consequuntur unde voluptatem.
+                            <br /><br />
+                            Lorem ipsum, dolor sit amet consectetur adipisicing
+                            elit. Adipisci tempora, non maxime aperiam excepturi
+                            incidunt.
+                        </p>
+                        <div class="socials"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
